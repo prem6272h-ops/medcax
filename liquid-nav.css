@@ -1,0 +1,27 @@
+@media(max-width:767px){
+nav.mobile-liquid-nav{display:grid!important;position:fixed!important;z-index:99999!important;left:0!important;right:0!important;bottom:max(16px,env(safe-area-inset-bottom))!important;top:auto!important;margin:0 auto!important;transform:none!important;width:calc(100% - 28px)!important;max-width:430px!important;height:72px!important;padding:0 8px!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;align-items:stretch!important;overflow:visible!important;isolation:isolate!important;background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important}
+nav.mobile-liquid-nav .liquid-indicator{display:none!important}
+nav.mobile-liquid-nav .nav-notch-surface{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;z-index:-1!important;overflow:visible!important;filter:drop-shadow(0 8px 14px rgba(15,60,73,.20));pointer-events:none!important}
+nav.mobile-liquid-nav .nav-notch-surface path{fill:#fff;stroke:#dcebe9;stroke-width:1}
+nav.mobile-liquid-nav a{position:relative!important;display:flex!important;flex-direction:column!important;justify-content:flex-end!important;align-items:center!important;gap:5px!important;padding:0 0 12px!important;min-height:0!important;overflow:visible!important;color:#49666e!important;text-decoration:none!important;transform:none!important;background:none!important;border:0!important;box-shadow:none!important;-webkit-tap-highlight-color:transparent;transition:color .25s ease!important}
+nav.mobile-liquid-nav a::before{content:none!important;display:none!important}
+nav.mobile-liquid-nav a svg{position:relative!important;z-index:2!important;width:23px!important;height:23px!important;fill:none!important;stroke:currentColor!important;stroke-width:1.7!important;stroke-linecap:round!important;stroke-linejoin:round!important;transition:transform .3s cubic-bezier(.2,.8,.2,1),color .25s ease!important;filter:none!important}
+nav.mobile-liquid-nav a span{position:relative!important;font-size:10px!important;line-height:12px!important;font-weight:600!important;transform:none!important;transition:color .25s ease!important}
+nav.mobile-liquid-nav a.active,nav.mobile-liquid-nav a.is-current{color:#087b78!important}
+nav.mobile-liquid-nav a.active svg,nav.mobile-liquid-nav a.is-current svg{transform:translateY(-19px)!important;color:#087b78!important}
+nav.mobile-liquid-nav a.active span,nav.mobile-liquid-nav a.is-current span{transform:none!important;color:#087b78!important}
+nav.mobile-liquid-nav .nav-float-dot{position:absolute;z-index:0;width:46px;height:46px;border-radius:50%;background:#e8f5f2;border:1px solid #d2ebe5;top:-9px;left:var(--notch-x,10%);transform:translateX(-50%);pointer-events:none;transition:left .32s ease;box-shadow:0 3px 9px #164c4b12}
+nav.mobile-liquid-nav a:focus-visible{outline:2px solid #087b78!important;outline-offset:-2px!important;border-radius:20px!important}
+body{padding-bottom:calc(100px + env(safe-area-inset-bottom))!important}
+}
+@media(prefers-reduced-motion:reduce){nav.mobile-liquid-nav a,nav.mobile-liquid-nav a svg,nav.mobile-liquid-nav .nav-float-dot{transition:none!important}}
+
+/* Final active-state override: visibly distinct, flat, fixed */
+@media(max-width:767px){
+nav.mobile-liquid-nav{position:fixed!important;bottom:max(16px,env(safe-area-inset-bottom))!important;transform:none!important}
+nav.mobile-liquid-nav .nav-float-dot{background:#1e40af!important;border:2px solid #fff!important;box-shadow:0 4px 12px #1e40af45!important;width:46px!important;height:46px!important;top:-10px!important;transition:left .3s cubic-bezier(.2,.8,.2,1),background .2s ease!important}
+nav.mobile-liquid-nav a.active svg,nav.mobile-liquid-nav a.is-current svg{color:#fff!important;stroke:#fff!important;transform:translateY(-20px) scale(1.08)!important;transition:transform .28s cubic-bezier(.2,.8,.2,1),color .15s ease!important}
+nav.mobile-liquid-nav a.active span,nav.mobile-liquid-nav a.is-current span{color:#1e40af!important;font-weight:700!important}
+nav.mobile-liquid-nav a:active svg{transform:translateY(-17px) scale(.94)!important}
+nav.mobile-liquid-nav a:focus-visible{outline:2px solid #1e40af!important;outline-offset:-2px!important}
+}

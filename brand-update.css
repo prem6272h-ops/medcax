@@ -1,0 +1,15 @@
+
+/* Updated brand and incorporation certificate */
+.mx-brand {display:inline-flex!important;align-items:center!important;flex-shrink:0;}
+.mx-brand>span{display:none!important}
+.mx-brand>img{width:170px!important;height:72px!important;object-fit:contain!important;border-radius:6px!important;background:#fff!important;}
+.mx-brand-f>img{width:210px!important;height:88px!important}
+img[src*="kartik-choudhry-founder.jpg"]{object-fit:contain!important;background:#f1f6f5;aspect-ratio:3/4!important;max-height:580px;}
+.cert-section{padding:64px 20px;background:#f0f8f7;color:#12364a;scroll-margin-top:100px}
+.cert-wrap{max-width:1050px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.cert-wrap h2{font-size:clamp(30px,4vw,48px);line-height:1.15;margin:12px 0;color:#12364a}
+.cert-wrap p{font-size:17px;line-height:1.65;margin:12px 0}
+.cert-wrap figure{margin:0;padding:14px;background:white;border-radius:20px;box-shadow:0 12px 35px #163e4220}
+.cert-wrap img{width:100%;max-height:520px;object-fit:contain;display:block}
+.cert-wrap a{display:inline-block;color:#087d78;text-decoration:underline;font-weight:600;margin-top:12px}
+@media(max-width:760px){.mx-brand>img{width:130px!important;height:55px!important}.mx-brand-f>img{width:175px!important;height:74px!important}.cert-wrap{grid-template-columns:1fr;gap:20px}.cert-section{padding:40px 16px}}
